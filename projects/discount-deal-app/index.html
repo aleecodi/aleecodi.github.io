@@ -1,7 +1,276 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171421"><meta name="description" content="Aaron Lee's Kotlin Android Discount Deal App integrates REST services, MongoDB data, serialization, error handling, and client-side caching."><title>Discount Deal App — Aaron Lee</title><link rel="stylesheet" href="../../styles.css"><script src="../../main.js" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="wordmark" href="../../" aria-label="Aaron Lee, home"><span class="wordmark-mark">a<span>.</span></span><span>Aaron Lee</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="../../">Home</a><a href="../">Projects</a><a href="../../experience/">Experience</a><a href="../../about/">About</a><a class="nav-contact" href="mailto:alee670@calpoly.edu">Get in touch <span aria-hidden="true">↗</span></a></nav></header>
-<main id="main"><section class="case-hero shell"><a class="back-link" href="../">← All projects</a><p class="eyebrow"><span class="status-dot"></span> Mobile · Fall 2025</p><h1>Good deals,<br><span class="gradient-text">on the go.</span></h1><p class="page-intro">An Android app that brings online and nearby discounts into one place, backed by a client that can handle the less-than-perfect parts of mobile connectivity.</p><div class="tag-list"><span>Kotlin</span><span>Android</span><span>REST APIs</span><span>MongoDB</span><span>Client-side caching</span></div><div class="case-art case-art-phone" role="img" aria-label="Illustrated phone showing deal cards"><div class="phone-glow"></div><div class="deal-phone"><div class="phone-speaker"></div><div class="deal-topline">GOOD AFTERNOON <span>☼</span></div><h3>Find a little<br>something good.</h3><div class="deal-filter"><span>Nearby</span><span>Online</span><span>Saved</span></div><div class="deal-product"><i>☕</i><span><b>Neighborhood coffee</b><small>Local favorite · 0.6 mi</small></span><em>−20%</em></div><div class="deal-product"><i class="deal-icon-alt">✦</i><span><b>Weekend essentials</b><small>Online offer · 2 days left</small></span><em>−15%</em></div><div class="deal-tabbar">⌂ &nbsp;&nbsp; ◉ &nbsp;&nbsp; ♡ &nbsp;&nbsp; ☺</div></div><div class="case-art-caption">A MOBILE CLIENT BUILT AROUND REMOTE DATA</div></div></section>
-<section class="case-body shell"><aside class="case-aside"><span>PROJECT NOTES</span><dl><div><dt>Type</dt><dd>Full-stack mobile app</dd></div><div><dt>Role</dt><dd>Android development</dd></div><div><dt>Stack</dt><dd>Kotlin, Android</dd></div><div><dt>Services</dt><dd>REST, MongoDB</dd></div><div><dt>Focus</dt><dd>Data reliability</dd></div></dl><a class="case-next" href="../thelastslice/">Next project <span>→</span></a></aside><div class="case-copy"><section><p class="eyebrow">01 / The product</p><h2>Bring scattered offers into one mobile experience.</h2><p>The Discount Deal App is a full-stack Android application for finding online and nearby discounts in a centralized place. The mobile client retrieves and manages offer data from an external backend, which stores application data in MongoDB.</p><p>That puts the phone app in the middle of several moving parts: a person browsing deals, the Kotlin application, a network request, and a service that returns data from storage. My work focused on making those connections understandable and robust.</p></section><section><p class="eyebrow">02 / My work</p><h2>Design for the request that doesn’t go perfectly.</h2><p>I built Kotlin application layers that connect to REST services, serialize returned data, and handle errors. I also added client-side caching so the app can reuse data locally instead of relying on a fresh network response for every interaction.</p><p>Serialization is the translation layer between a service’s response and the objects an Android interface can work with. Error handling and caching then affect what the user sees when the service is unavailable, the response is unexpected, or connectivity is slow. Thinking through those states changed how I approached the mobile experience: a request is not only a happy-path function call, but part of the product’s behavior.</p></section><section><p class="eyebrow">03 / What I’m learning</p><h2>Mobile apps have to negotiate with reality.</h2><p>Mobile software moves between networks, screens, and moments when a person may be in a hurry. This project gave me practice thinking about the quality of data at the boundary between the client and backend, and about how technical decisions like caching can make an app feel more responsive.</p><p>It also helped me understand full-stack work through a mobile lens: even when I’m building the client, the API contract and database-backed service are part of the user experience I’m responsible for integrating.</p></section><div class="case-nav"><a href="../mustanghours/">← MustangHours</a><a href="../thelastslice/">The Last Slice case study →</a></div></div></section>
-<section class="contact-section"><div class="shell contact-inner"><div><p class="eyebrow">More from my work</p><h2>Explore another<br><span class="gradient-text">project story.</span></h2></div><a class="button button-primary" href="../">All projects <span aria-hidden="true">↗</span></a></div></section></main><footer class="site-footer shell"><a class="wordmark footer-mark" href="../../"><span class="wordmark-mark">a<span>.</span></span><span>Aaron Lee</span></a><p>Built with curiosity, coffee, and a sunset palette.</p><div class="footer-links"><a href="https://github.com/crazzedman" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aaron-lee-b5a855252" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:alee670@calpoly.edu">Email ↗</a></div><span class="copyright">© <span data-year>2026</span> Aaron Lee</span></footer></body></html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171421">
+    <meta
+      name="description"
+      content="Aaron Lee's Kotlin Android Discount Deal App integrates REST services, MongoDB data, serialization, error handling, and client-side caching."
+    >
+    <title>Discount Deal App — Aaron Lee</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../main.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="../../" aria-label="Aaron Lee, home">
+        <span class="wordmark-mark">a<span>.</span></span>
+        <span>Aaron Lee</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="../../">Home</a>
+        <a href="../">Projects</a>
+        <a href="../../experience/">Experience</a>
+        <a href="../../about/">About</a>
+        <a class="nav-contact" href="mailto:alee670@calpoly.edu">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main" class="discount-deal-page">
+      <section class="case-hero shell">
+        <a class="back-link" href="../">← All projects</a>
+
+        <div class="case-hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot"></span>
+            Mobile · Fall 2025
+          </p>
+
+          <h1>
+            Good deals,<br>
+            <span class="gradient-text">on the go.</span>
+          </h1>
+
+          <p class="page-intro">
+            An Android app that brings online and nearby discounts into one
+            place, backed by a client that can handle the less-than-perfect
+            parts of mobile connectivity.
+          </p>
+
+          <div class="tag-list">
+            <span>Kotlin</span>
+            <span>Android</span>
+            <span>REST APIs</span>
+            <span>MongoDB</span>
+            <span>Client-side caching</span>
+          </div>
+        </div>
+
+        <div
+          class="case-art case-art-phone"
+          role="img"
+          aria-label="Illustrated phone showing deal cards"
+        >
+          <div class="phone-glow"></div>
+
+          <div class="deal-phone">
+            <div class="phone-speaker"></div>
+
+            <div class="deal-topline">
+              GOOD AFTERNOON <span>☼</span>
+            </div>
+
+            <h3>
+              Find a little<br>
+              something good.
+            </h3>
+
+            <div class="deal-filter">
+              <span>Nearby</span>
+              <span>Online</span>
+              <span>Saved</span>
+            </div>
+
+            <div class="deal-product">
+              <i>☕</i>
+              <span>
+                <b>Neighborhood coffee</b>
+                <small>Local favorite · 0.6 mi</small>
+              </span>
+              <em>−20%</em>
+            </div>
+
+            <div class="deal-product">
+              <i class="deal-icon-alt">✦</i>
+              <span>
+                <b>Weekend essentials</b>
+                <small>Online offer · 2 days left</small>
+              </span>
+              <em>−15%</em>
+            </div>
+
+            <div class="deal-tabbar">
+              ⌂ &nbsp;&nbsp; ◉ &nbsp;&nbsp; ♡ &nbsp;&nbsp; ☺
+            </div>
+          </div>
+
+          <div class="case-art-caption">
+            A MOBILE CLIENT BUILT AROUND REMOTE DATA
+          </div>
+        </div>
+      </section>
+
+      <section class="case-body shell">
+        <aside class="case-aside">
+          <span>PROJECT NOTES</span>
+
+          <dl>
+            <div>
+              <dt>Type</dt>
+              <dd>Full-stack mobile app</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd>Android development</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Kotlin, Android</dd>
+            </div>
+            <div>
+              <dt>Services</dt>
+              <dd>REST, MongoDB</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Data reliability</dd>
+            </div>
+          </dl>
+
+          <a class="case-next" href="../thelastslice/">
+            Next project <span>→</span>
+          </a>
+        </aside>
+
+        <div class="case-copy">
+          <section>
+            <p class="eyebrow">01 / The product</p>
+            <h2>Bring scattered offers into one mobile experience.</h2>
+
+            <p>
+              The Discount Deal App is a full-stack Android application for
+              finding online and nearby discounts in a centralized place. The
+              mobile client retrieves and manages offer data from an external
+              backend, which stores application data in MongoDB.
+            </p>
+
+            <p>
+              That puts the phone app in the middle of several moving parts: a
+              person browsing deals, the Kotlin application, a network request,
+              and a service that returns data from storage. My work focused on
+              making those connections understandable and robust.
+            </p>
+          </section>
+
+          <section>
+            <p class="eyebrow">02 / My work</p>
+            <h2>Design for the request that doesn’t go perfectly.</h2>
+
+            <p>
+              I built Kotlin application layers that connect to REST services,
+              serialize returned data, and handle errors. I also added
+              client-side caching so the app can reuse data locally instead of
+              relying on a fresh network response for every interaction.
+            </p>
+
+            <p>
+              Serialization is the translation layer between a service’s
+              response and the objects an Android interface can work with.
+              Error handling and caching then affect what the user sees when the
+              service is unavailable, the response is unexpected, or
+              connectivity is slow. Thinking through those states changed how I
+              approached the mobile experience: a request is not only a
+              happy-path function call, but part of the product’s behavior.
+            </p>
+          </section>
+
+          <section>
+            <p class="eyebrow">03 / What I’m learning</p>
+            <h2>Mobile apps have to negotiate with reality.</h2>
+
+            <p>
+              Mobile software moves between networks, screens, and moments when
+              a person may be in a hurry. This project gave me practice thinking
+              about the quality of data at the boundary between the client and
+              backend, and about how technical decisions like caching can make
+              an app feel more responsive.
+            </p>
+
+            <p>
+              It also helped me understand full-stack work through a mobile
+              lens: even when I’m building the client, the API contract and
+              database-backed service are part of the user experience I’m
+              responsible for integrating.
+            </p>
+          </section>
+
+          <div class="case-nav">
+            <a href="../mustanghours/">← MustangHours</a>
+            <a href="../thelastslice/">The Last Slice case study →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="shell contact-inner">
+          <div>
+            <p class="eyebrow">More from my work</p>
+            <h2>
+              Explore another<br>
+              <span class="gradient-text">project story.</span>
+            </h2>
+          </div>
+
+          <a class="button button-primary" href="../">
+            All projects <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="wordmark footer-mark" href="../../">
+        <span class="wordmark-mark">a<span>.</span></span>
+        <span>Aaron Lee</span>
+      </a>
+
+      <p>Built with curiosity, coffee, and a sunset palette.</p>
+
+      <div class="footer-links">
+        <a href="https://github.com/crazzedman" target="_blank" rel="noreferrer">
+          GitHub ↗
+        </a>
+        <a
+          href="https://www.linkedin.com/in/aaron-lee-b5a855252"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+        <a href="mailto:alee670@calpoly.edu">Email ↗</a>
+      </div>
+
+      <span class="copyright">
+        © <span data-year>2026</span> Aaron Lee
+      </span>
+    </footer>
+  </body>
+</html>
