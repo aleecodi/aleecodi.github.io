@@ -1,251 +1,164 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#171421">
-    <meta
-      name="description"
-      content="Findr is Aaron Lee's full-stack event discovery and hosting project, with a map-based interface and an emphasis on accessible, useful workflows."
-    >
-    <title>Findr — Aaron Lee</title>
-    <link rel="stylesheet" href="../../styles.css">
-    <script src="../../main.js" defer></script>
-  </head>
-
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <a class="wordmark" href="../../" aria-label="Aaron Lee, home">
-        <span class="wordmark-mark">a<span>.</span></span>
-        <span>Aaron Lee</span>
-      </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="site-nav"
-        aria-label="Open navigation"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="../../">Home</a>
-        <a href="../">Projects</a>
-        <a href="../../experience/">Experience</a>
-        <a href="../../about/">About</a>
-        <a class="nav-contact" href="mailto:alee670@calpoly.edu">
-          Get in touch <span aria-hidden="true">↗</span>
-        </a>
-      </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171421">
+  <meta name="description" content="Findr is a full-stack event discovery and hosting application focused on helping people find local events through a map-based interface.">
+  <title>Findr — Aaron Lee</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body class="project-report">
+  <div class="wrap">
+    <header class="topline">
+      <strong>Project Case Study · Findr</strong>
+      <a href="../../">Aaron Lee</a>
     </header>
 
-    <main id="main" class="findr-page">
-      <section class="case-hero shell">
-        <a class="back-link" href="../">← All projects</a>
-
-        <p class="eyebrow">
-          <span class="status-dot"></span>
-          Full stack · Fall 2025 — present
-        </p>
-
-        <h1>
-          Find your<br>
-          <span class="gradient-text">next good thing.</span>
-        </h1>
-
-        <p class="page-intro">
-          A full-stack event discovery and hosting application built around a
-          simple idea: local plans are easier to make when the right events are
-          easier to find.
-        </p>
-
-        <div class="tag-list">
-          <span>React</span>
-          <span>JavaScript</span>
-          <span>Full stack</span>
-          <span>Interactive map</span>
-          <span>Accessibility</span>
-        </div>
-
-        <div
-          class="case-art case-art-map"
-          role="img"
-          aria-label="Map interface highlighting nearby events"
-        >
-          <div class="map-grid-large"></div>
-          <div class="map-road road-a"></div>
-          <div class="map-road road-b"></div>
-          <div class="map-road road-c"></div>
-          <div class="map-street street-a">HIGUERA ST</div>
-          <div class="map-street street-b">MARSH ST</div>
-          <div class="event-pin pin-a">✦</div>
-          <div class="event-pin pin-b">✦</div>
-          <div class="event-pin pin-c">✦</div>
-
-          <div class="event-detail">
-            <span>TONIGHT · 6:30 PM</span>
-            <b>Live music nearby</b>
-            <small>Downtown · 1.2 mi</small>
-          </div>
-
-          <div class="case-art-caption">
-            DISCOVER WHAT'S HAPPENING NEARBY
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <p class="eyebrow">Full stack · Fall 2025 — present</p>
+          <h1 id="title">Find your<br><span class="gradient">next good thing.</span></h1>
+          <p class="dek">A full-stack event discovery and hosting application built around a simple idea: local plans are easier to make when the right events are easier to find.</p>
+          <div class="pills">
+            <span>React</span>
+            <span>JavaScript</span>
+            <span>Full stack</span>
+            <span>Interactive map</span>
+            <span>Accessibility</span>
           </div>
         </div>
-      </section>
-
-      <section class="case-body shell">
-        <aside class="case-aside">
-          <span>PROJECT NOTES</span>
-
+        <aside class="snapshot" aria-label="Project summary">
+          <h2>Project at a glance</h2>
           <dl>
-            <div>
-              <dt>Type</dt>
-              <dd>Full-stack web app</dd>
-            </div>
-            <div>
-              <dt>Role</dt>
-              <dd>Frontend lead / Scrum</dd>
-            </div>
-            <div>
-              <dt>Stack</dt>
-              <dd>React, JavaScript</dd>
-            </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>Event discovery + hosting</dd>
-            </div>
+            <div><dt>Focus</dt><dd>Event discovery + hosting</dd></div>
+            <div><dt>Frontend</dt><dd>React / JavaScript</dd></div>
+            <div><dt>Interface</dt><dd>Map-based discovery</dd></div>
+            <div><dt>Team role</dt><dd>Frontend lead / Scrum</dd></div>
           </dl>
-
-          <a class="case-next" href="../mustanghours/">
-            Next project <span>→</span>
-          </a>
         </aside>
-
-        <div class="case-copy">
-          <section>
-            <p class="eyebrow">01 / The product</p>
-            <h2>From “what’s around?” to “let’s go.”</h2>
-
-            <p>
-              Findr is a map-based application for discovering and hosting local
-              events. The map gives people a starting point for exploring what’s
-              happening nearby, while event details help them decide what to do.
-              Hosting is the other side of the product: organizers need a
-              straightforward way to share an event so that someone else can
-              find it.
-            </p>
-
-            <p>
-              Thinking about both audiences changes the shape of the experience.
-              Discovery needs to support browsing and comparison; hosting needs
-              to make the key information clear enough to publish and useful
-              enough for someone deciding whether to attend.
-            </p>
-          </section>
-
-          <section>
-            <p class="eyebrow">02 / My role</p>
-            <h2>Connect the interface to the workflow.</h2>
-
-            <p>
-              I spearhead frontend architecture and reusable UI work, coordinate
-              tasks across the team, and help organize development sprints. I’ve
-              also led accessibility-focused design practices so that the
-              interface is easier to use across different audiences and
-              interaction styles.
-            </p>
-
-            <p>
-              Because this is a full-stack project, my work considers how the
-              interface fits into the larger application: event information has
-              to move through the product in ways that support both discovery
-              and hosting. I pay attention to those connections while keeping
-              the UI components reusable and the team’s implementation work
-              aligned.
-            </p>
-
-            <p>
-              On the team side, sprint planning makes broad goals actionable.
-              Breaking work into concrete tasks gives us a way to coordinate,
-              review what is working, and adjust as the product takes shape.
-            </p>
-          </section>
-
-          <section>
-            <p class="eyebrow">03 / What I’m learning</p>
-            <h2>Accessibility is part of product quality.</h2>
-
-            <p>
-              A map can communicate location quickly, but it cannot be the only
-              way to understand an event. Useful text, readable information,
-              and predictable interaction all matter. Findr has helped me think
-              about accessibility as part of the main product flow rather than
-              a final pass.
-            </p>
-
-            <p>
-              It has also helped me grow as a frontend teammate: keep shared
-              patterns understandable, bring design questions into the
-              conversation early, and connect implementation decisions back to
-              what a person is trying to do.
-            </p>
-          </section>
-
-          <div class="case-nav">
-            <a href="../graphics/">← Graphics project</a>
-            <a href="../mustanghours/">MustangHours case study →</a>
-          </div>
-        </div>
       </section>
 
-      <section class="contact-section">
-        <div class="shell contact-inner">
+      <nav class="contents" aria-label="Page contents">
+        <a href="#description">Overview</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#results">Project visual</a>
+        <a href="#process">Implementation</a>
+        <a href="#references">References</a>
+      </nav>
+
+      <section class="section" id="description">
+        <div class="section-head">
+          <span class="section-num">01</span>
           <div>
-            <p class="eyebrow">More from my work</p>
-            <h2>
-              Explore another<br>
-              <span class="gradient-text">project story.</span>
-            </h2>
+            <p class="eyebrow">Project description</p>
+            <h2>From “what’s around?” to “let’s go.”</h2>
           </div>
-
-          <a class="button button-primary" href="../">
-            All projects <span aria-hidden="true">↗</span>
-          </a>
+        </div>
+        <div class="overview-grid">
+          <div class="overview-copy">
+            <p>Findr is a map-based application for discovering and hosting local events. The map gives people a starting point for exploring what’s happening nearby, while event details help them decide what to do. Hosting is the other side of the product: organizers need a straightforward way to share an event so that someone else can find it.</p>
+            <p>Thinking about both audiences changes the shape of the experience. Discovery needs to support browsing and comparison; hosting needs to make the key information clear enough to publish and useful enough for someone deciding whether to attend.</p>
+          </div>
+          <aside class="focus-card">
+            <h3>Project goal</h3>
+            <p>Make it easier to discover local events and give organizers a clear way to share them.</p>
+          </aside>
         </div>
       </section>
+
+      <section class="section" id="technologies">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <div>
+            <p class="eyebrow">Key technologies</p>
+            <h2>Tools and techniques.</h2>
+          </div>
+        </div>
+        <div class="tech-grid">
+          <article class="tech-item"><span class="tech-index">01</span><div><h3>React</h3><p>Builds the component-based interface.</p></div></article>
+          <article class="tech-item"><span class="tech-index">02</span><div><h3>JavaScript</h3><p>Supports interactive application behavior.</p></div></article>
+          <article class="tech-item"><span class="tech-index">03</span><div><h3>Map-based discovery</h3><p>Gives users a geographic starting point for exploring events.</p></div></article>
+          <article class="tech-item"><span class="tech-index">04</span><div><h3>Accessible UI</h3><p>Keeps event information and controls usable across interaction styles.</p></div></article>
+          <article class="tech-item"><span class="tech-index">05</span><div><h3>Full-stack workflow</h3><p>Connects discovery and hosting experiences to the broader application.</p></div></article>
+          <article class="tech-item"><span class="tech-index">06</span><div><h3>Scrum collaboration</h3><p>Helps the team plan work, coordinate tasks, and adapt.</p></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="results">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <div>
+            <p class="eyebrow">Project visual</p>
+            <h2>Illustrating the experience.</h2>
+          </div>
+        </div>
+        <div class="image-notice">
+          <strong>Image note:</strong>
+          <span>Map interface illustration for event discovery; shown as a concept visual, not a screenshot of the running app.</span>
+        </div>
+        <div class="gallery single-preview">
+          <figure class="project-preview-art">
+            <div class="case-art case-art-map" role="img" aria-label="Illustrated map interface highlighting nearby events">
+              <div class="map-grid-large"></div><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div><div class="map-street street-a">HIGUERA ST</div><div class="map-street street-b">MARSH ST</div><div class="event-pin pin-a">✦</div><div class="event-pin pin-b">✦</div><div class="event-pin pin-c">✦</div><div class="event-detail"><span>TONIGHT · 6:30 PM</span><b>Live music nearby</b><small>Downtown · 1.2 mi</small></div><div class="case-art-caption">FINDR · EVENT DISCOVERY CONCEPT</div>
+            </div>
+            <figcaption>Map interface illustration for event discovery; shown as a concept visual, not a screenshot of the running app.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <div>
+            <p class="eyebrow">Implementation</p>
+            <h2>Connect the interface to the workflow.</h2>
+          </div>
+        </div>
+        <div class="overview-copy">
+          <p>I spearhead frontend architecture and reusable UI work, coordinate tasks across the team, and help organize development sprints. I’ve also led accessibility-focused design practices so that the interface is easier to use across different audiences and interaction styles.</p>
+          <p>Because this is a full-stack project, my work considers how the interface fits into the larger application: event information has to move through the product in ways that support both discovery and hosting. I pay attention to those connections while keeping the UI components reusable and the team’s implementation work aligned.</p>
+          <p>On the team side, sprint planning makes broad goals actionable. Breaking work into concrete tasks gives us a way to coordinate, review what is working, and adjust as the product takes shape.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card"><h3>Reusable UI</h3><p>Shared interface patterns make event details and workflows easier to maintain.</p></article>
+          <article class="process-card"><h3>Accessible discovery</h3><p>Text and predictable controls complement the map view.</p></article>
+          <article class="process-card"><h3>Team delivery</h3><p>Sprint planning helps turn product goals into coordinated tasks.</p></article>
+        </div>
+        <div class="focus-card learning-card">
+          <h3>What I’m learning</h3>
+          <p><strong>Accessibility is part of product quality.</strong> A map can communicate location quickly, but it cannot be the only way to understand an event. Useful text, readable information, and predictable interaction all matter. Findr has helped me think about accessibility as part of the main product flow rather than a final pass. It has also helped me grow as a frontend teammate: keep shared patterns understandable, bring design questions into the conversation early, and connect implementation decisions back to what a person is trying to do.</p>
+        </div>
+      </section>
+
+      <section class="section" id="references">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <div>
+            <p class="eyebrow">References and resources</p>
+            <h2>Documentation and further reading.</h2>
+          </div>
+        </div>
+        <ul class="references">
+          <li><a href="https://react.dev/learn" target="_blank" rel="noreferrer">React documentation</a><br>Reference for React components and interface development.</li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noreferrer">MDN JavaScript Guide</a><br>Language reference for JavaScript.</li>
+          <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noreferrer">W3C Web Accessibility Initiative</a><br>Accessibility guidance for web interfaces.</li>
+        </ul>
+        <p class="credits-note">Links are provided as learning references for the technologies and practices described in this case study.</p>
+      </section>
+
+      <nav class="contents project-nav" aria-label="Other project pages">
+        <a href="../graphics/">← Graphics project</a>
+        <a href="../mustanghours/">MustangHours case study →</a>
+        <a href="../">All projects</a>
+      </nav>
     </main>
 
-    <footer class="site-footer shell">
-      <a class="wordmark footer-mark" href="../../">
-        <span class="wordmark-mark">a<span>.</span></span>
-        <span>Aaron Lee</span>
-      </a>
-
-      <p>Built with curiosity, coffee, and a sunset palette.</p>
-
-      <div class="footer-links">
-        <a href="https://github.com/crazzedman" target="_blank" rel="noreferrer">
-          GitHub ↗
-        </a>
-        <a
-          href="https://www.linkedin.com/in/aaron-lee-b5a855252"
-          target="_blank"
-          rel="noreferrer"
-        >
-          LinkedIn ↗
-        </a>
-        <a href="mailto:alee670@calpoly.edu">Email ↗</a>
-      </div>
-
-      <span class="copyright">
-        © <span data-year>2026</span> Aaron Lee
-      </span>
+    <footer class="footer">
+      <span>Project Case Study · Aaron Lee</span>
+      <a href="#title">Back to top ↑</a>
     </footer>
-  </body>
+  </div>
+</body>
 </html>

@@ -1,14 +1,251 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171421"><meta name="description" content="Explore Aaron Lee's software, graphics, mobile, and database project case studies."><title>Projects — Aaron Lee</title><link rel="stylesheet" href="../styles.css"><script src="../main.js" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="wordmark" href="../" aria-label="Aaron Lee, home"><span class="wordmark-mark">a<span>.</span></span><span>Aaron Lee</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="../">Home</a><a href="./">Projects</a><a href="../experience/">Experience</a><a href="../about/">About</a><a class="nav-contact" href="mailto:alee670@calpoly.edu">Get in touch <span aria-hidden="true">↗</span></a></nav></header>
-<main id="main"><section class="page-hero shell"><p class="eyebrow"><span class="status-dot"></span> Things I’m building &amp; learning</p><h1>Work in<br><span class="gradient-text">progress.</span></h1><p class="page-intro">Five different problems, from full-stack products to graphics and data design. Each project has its own page with the context, decisions, and lessons behind the code.</p><div class="page-hero-line"><span>PROJECT INDEX</span><span>01 — 05</span></div></section>
-<section class="project-index-grid shell" aria-label="Project case studies">
-<a class="index-project index-project-wide" href="mustanghours/"><div class="index-art index-art-calendar"><span class="index-number">01 / FULL STACK</span><div class="index-calendar"><b>Office Hours</b><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>2:00 PM · Building 14</small></div></div><div class="index-project-copy"><div><p class="eyebrow">Fall 2026 — present · SvelteKit / TypeScript</p><h2>MustangHours</h2><p>Helping faculty manage office hours and students find the help they need. My work spans relational data design, passwordless sign-in, calendar exports, and team delivery.</p></div><span class="index-arrow">↗</span></div></a>
-<a class="index-project" href="findr/"><div class="index-art index-art-map"><span class="index-number">02 / FULL STACK</span><div class="index-map-lines"></div><i class="index-pin pin-one"></i><i class="index-pin pin-two"></i><div class="index-event-label">HAPPENING NEAR YOU</div></div><div class="index-project-copy"><div><p class="eyebrow">Fall 2025 — present · React / JavaScript</p><h2>Findr</h2><p>A full-stack local event discovery and hosting app, with map-based exploration and accessibility-focused interface work.</p></div><span class="index-arrow">↗</span></div></a>
-<a class="index-project" href="discount-deal-app/"><div class="index-art index-art-mobile"><span class="index-number">03 / MOBILE</span><div class="index-mini-phone"><i></i><b>Find a little<br>something good.</b><small>☕ &nbsp; Local coffee deal</small><small>✦ &nbsp; Weekend pick</small></div></div><div class="index-project-copy"><div><p class="eyebrow">Fall 2025 · Kotlin / Android</p><h2>Discount Deal App</h2><p>A mobile app for nearby and online offers, with REST integration, serialized data, error handling, and client-side caching.</p></div><span class="index-arrow">↗</span></div></a>
-<a class="index-project" href="graphics/"><div class="index-art index-art-mountain"><span class="index-number">04 / COMPUTER GRAPHICS</span><div class="index-mountain-sun"></div><div class="index-mountain-shape"></div><div class="index-mountain-person">●</div><div class="index-mountain-snowman">●<i>●</i></div></div><div class="index-project-copy"><div><p class="eyebrow">C++ · OpenGL / GLSL</p><h2>Mountain Graphics Project</h2><p>An interactive 3D mountain world made through scene transforms, camera work, lighting, textures, and shader experiments.</p></div><span class="index-arrow">↗</span></div></a>
-<a class="index-project" href="thelastslice/"><div class="index-art index-art-pizza"><span class="index-number">05 / DATABASES</span><div class="index-data-table"><b>ORDER</b><b>ITEM</b><b>PRICE</b><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="index-pizza">◢</div></div><div class="index-project-copy"><div><p class="eyebrow">Relational design · SQL</p><h2>The Last Slice</h2><p>A database project that models the information and relationships behind a pizza business, with a focus on structure and integrity.</p></div><span class="index-arrow">↗</span></div></a>
-</section>
-<section class="contact-section"><div class="shell contact-inner"><div><p class="eyebrow">Curious about a project?</p><h2>Let’s talk about<br><span class="gradient-text">what’s next.</span></h2></div><a class="button button-primary" href="mailto:alee670@calpoly.edu">Get in touch <span aria-hidden="true">↗</span></a></div></section></main>
-<footer class="site-footer shell"><a class="wordmark footer-mark" href="../"><span class="wordmark-mark">a<span>.</span></span><span>Aaron Lee</span></a><p>Built with curiosity, coffee, and a sunset palette.</p><div class="footer-links"><a href="https://github.com/crazzedman" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aaron-lee-b5a855252" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:alee670@calpoly.edu">Email ↗</a></div><span class="copyright">© <span data-year>2026</span> Aaron Lee</span></footer></body></html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171421">
+    <meta
+      name="description"
+      content="Explore Aaron Lee's software, graphics, mobile, and database project case studies."
+    >
+    <title>Projects — Aaron Lee</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../main.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Aaron Lee, home">
+        <span class="wordmark-mark">a<span>.</span></span>
+        <span>Aaron Lee</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="../">Home</a>
+        <a href="./">Projects</a>
+        <a href="../experience/">Experience</a>
+        <a href="../about/">About</a>
+        <a class="nav-contact" href="mailto:alee670@calpoly.edu">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero shell">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          Things I’m building &amp; learning
+        </p>
+
+        <h1>
+          Work in<br>
+          <span class="gradient-text">progress.</span>
+        </h1>
+
+        <p class="page-intro">
+          Five different problems, from full-stack products to graphics and data
+          design. Each project has its own page with the context, decisions, and
+          lessons behind the code.
+        </p>
+
+        <div class="page-hero-line">
+          <span>PROJECT INDEX</span>
+          <span>01 — 05</span>
+        </div>
+      </section>
+
+      <section
+        class="project-index-grid shell"
+        aria-label="Project case studies"
+      >
+        <a class="index-project index-project-wide" href="mustanghours/">
+          <div class="index-art index-art-calendar">
+            <span class="index-number">01 / FULL STACK</span>
+
+            <div class="index-calendar">
+              <b>Office Hours</b>
+              <div>
+                <i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <small>2:00 PM · Building 14</small>
+            </div>
+          </div>
+
+          <div class="index-project-copy">
+            <div>
+              <p class="eyebrow">
+                Fall 2026 — present · SvelteKit / TypeScript
+              </p>
+              <h2>MustangHours</h2>
+              <p>
+                Helping faculty manage office hours and students find the help
+                they need. My work spans relational data design, passwordless
+                sign-in, calendar exports, and team delivery.
+              </p>
+            </div>
+            <span class="index-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="index-project" href="findr/">
+          <div class="index-art index-art-map">
+            <span class="index-number">02 / FULL STACK</span>
+            <div class="index-map-lines"></div>
+            <i class="index-pin pin-one"></i>
+            <i class="index-pin pin-two"></i>
+            <div class="index-event-label">HAPPENING NEAR YOU</div>
+          </div>
+
+          <div class="index-project-copy">
+            <div>
+              <p class="eyebrow">
+                Fall 2025 — present · React / JavaScript
+              </p>
+              <h2>Findr</h2>
+              <p>
+                A full-stack local event discovery and hosting app, with
+                map-based exploration and accessibility-focused interface work.
+              </p>
+            </div>
+            <span class="index-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="index-project" href="discount-deal-app/">
+          <div class="index-art index-art-mobile">
+            <span class="index-number">03 / MOBILE</span>
+
+            <div class="index-mini-phone">
+              <i></i>
+              <b>Find a little<br>something good.</b>
+              <small>☕ &nbsp; Local coffee deal</small>
+              <small>✦ &nbsp; Weekend pick</small>
+            </div>
+          </div>
+
+          <div class="index-project-copy">
+            <div>
+              <p class="eyebrow">Fall 2025 · Kotlin / Android</p>
+              <h2>Discount Deal App</h2>
+              <p>
+                A mobile app for nearby and online offers, with REST
+                integration, serialized data, error handling, and client-side
+                caching.
+              </p>
+            </div>
+            <span class="index-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="index-project" href="graphics/">
+          <div class="index-art index-art-mountain">
+            <span class="index-number">04 / COMPUTER GRAPHICS</span>
+            <div class="index-mountain-sun"></div>
+            <div class="index-mountain-shape"></div>
+            <div class="index-mountain-person">●</div>
+            <div class="index-mountain-snowman">●<i>●</i></div>
+          </div>
+
+          <div class="index-project-copy">
+            <div>
+              <p class="eyebrow">C++ · OpenGL / GLSL</p>
+              <h2>Mountain Graphics Project</h2>
+              <p>
+                An interactive 3D mountain world made through scene transforms,
+                camera work, lighting, textures, and shader experiments.
+              </p>
+            </div>
+            <span class="index-arrow">↗</span>
+          </div>
+        </a>
+
+        <a class="index-project" href="thelastslice/">
+          <div class="index-art index-art-pizza">
+            <span class="index-number">05 / DATABASES</span>
+
+            <div class="index-data-table">
+              <b>ORDER</b>
+              <b>ITEM</b>
+              <b>PRICE</b>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+            </div>
+
+            <div class="index-pizza">◢</div>
+          </div>
+
+          <div class="index-project-copy">
+            <div>
+              <p class="eyebrow">Relational design · SQL</p>
+              <h2>The Last Slice</h2>
+              <p>
+                A database project that models the information and
+                relationships behind a pizza business, with a focus on
+                structure and integrity.
+              </p>
+            </div>
+            <span class="index-arrow">↗</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="contact-section">
+        <div class="shell contact-inner">
+          <div>
+            <p class="eyebrow">Curious about a project?</p>
+            <h2>
+              Let’s talk about<br>
+              <span class="gradient-text">what’s next.</span>
+            </h2>
+          </div>
+
+          <a class="button button-primary" href="mailto:alee670@calpoly.edu">
+            Get in touch <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="wordmark footer-mark" href="../">
+        <span class="wordmark-mark">a<span>.</span></span>
+        <span>Aaron Lee</span>
+      </a>
+
+      <p>Built with curiosity, coffee, and a sunset palette.</p>
+
+      <div class="footer-links">
+        <a href="https://github.com/aleecodi" target="_blank" rel="noreferrer">
+          GitHub ↗
+        </a>
+        <a
+          href="https://www.linkedin.com/in/aaron-lee-b5a855252"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+        <a href="mailto:alee670@calpoly.edu">Email ↗</a>
+      </div>
+
+      <span class="copyright">
+        © <span data-year>2026</span> Aaron Lee
+      </span>
+    </footer>
+  </body>
+</html>

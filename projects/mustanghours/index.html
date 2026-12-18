@@ -1,301 +1,167 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#171421">
-    <meta
-      name="description"
-      content="MustangHours is a full-stack office-hours scheduling platform Aaron Lee is building with SvelteKit, TypeScript, PostgreSQL, and Docker."
-    >
-    <title>MustangHours — Aaron Lee</title>
-    <link rel="stylesheet" href="../../styles.css">
-    <script src="../../main.js" defer></script>
-  </head>
-
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <a class="wordmark" href="../../" aria-label="Aaron Lee, home">
-        <span class="wordmark-mark">a<span>.</span></span>
-        <span>Aaron Lee</span>
-      </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="site-nav"
-        aria-label="Open navigation"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="../../">Home</a>
-        <a href="../">Projects</a>
-        <a href="../../experience/">Experience</a>
-        <a href="../../about/">About</a>
-        <a class="nav-contact" href="mailto:alee670@calpoly.edu">
-          Get in touch <span aria-hidden="true">↗</span>
-        </a>
-      </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171421">
+  <meta name="description" content="MustangHours is a full-stack office-hours scheduling platform built with SvelteKit, TypeScript, PostgreSQL, and Docker.">
+  <title>MustangHours — Aaron Lee</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body class="project-report">
+  <div class="wrap">
+    <header class="topline">
+      <strong>Project Case Study · MustangHours</strong>
+      <a href="../../">Aaron Lee</a>
     </header>
 
-    <main id="main" class="mustanghours-page">
-      <section class="case-hero shell">
-        <a class="back-link" href="../">← All projects</a>
-
-        <p class="eyebrow">
-          <span class="status-dot"></span>
-          Full stack · Fall 2026 — present
-        </p>
-
-        <h1>
-          Office hours,<br>
-          <span class="gradient-text">easier to find.</span>
-        </h1>
-
-        <p class="page-intro">
-          A scheduling platform that helps Cal Poly faculty manage office hours
-          and gives students a clearer way to find the help they need.
-        </p>
-
-        <div class="tag-list">
-          <span>SvelteKit</span>
-          <span>TypeScript</span>
-          <span>PostgreSQL</span>
-          <span>Docker</span>
-          <span>Resend</span>
-          <span>AWS</span>
-        </div>
-
-        <div
-          class="case-art case-art-calendar"
-          role="img"
-          aria-label="Weekly calendar interface showing office hour sessions"
-        >
-          <div class="schedule-window">
-            <div class="schedule-header">
-              <b>Office Hours</b>
-              <span>‹ &nbsp; Week of Nov 16 &nbsp; ›</span>
-              <span class="schedule-avatar">AL</span>
-            </div>
-
-            <div class="schedule-columns">
-              <div class="schedule-day">
-                <small>MON</small>
-                <b>16</b>
-                <i></i>
-                <i></i>
-                <i></i>
-              </div>
-
-              <div class="schedule-day active">
-                <small>TUE</small>
-                <b>17</b>
-                <i></i>
-                <i class="session"></i>
-                <i></i>
-              </div>
-
-              <div class="schedule-day">
-                <small>WED</small>
-                <b>18</b>
-                <i></i>
-                <i></i>
-                <i class="session"></i>
-              </div>
-
-              <div class="schedule-day">
-                <small>THU</small>
-                <b>19</b>
-                <i></i>
-                <i></i>
-                <i></i>
-              </div>
-
-              <div class="schedule-day">
-                <small>FRI</small>
-                <b>20</b>
-                <i></i>
-                <i class="session"></i>
-                <i></i>
-              </div>
-            </div>
-
-            <div class="schedule-note">
-              2:00 PM &nbsp; Drop in · Building 14, Room 202
-            </div>
-          </div>
-
-          <div class="case-art-caption">
-            A SHARED CALENDAR, A CLEARER NEXT STEP
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <p class="eyebrow">Full stack · Fall 2026 — present</p>
+          <h1 id="title">Office hours,<br><span class="gradient">easier to find.</span></h1>
+          <p class="dek">A scheduling platform that helps Cal Poly faculty manage office hours and gives students a clearer way to find the help they need.</p>
+          <div class="pills">
+            <span>SvelteKit</span>
+            <span>TypeScript</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+            <span>Resend</span>
+            <span>AWS</span>
           </div>
         </div>
-      </section>
-
-      <section class="case-body shell">
-        <aside class="case-aside">
-          <span>PROJECT NOTES</span>
-
+        <aside class="snapshot" aria-label="Project summary">
+          <h2>Project at a glance</h2>
           <dl>
-            <div>
-              <dt>Type</dt>
-              <dd>Full-stack platform</dd>
-            </div>
-            <div>
-              <dt>Role</dt>
-              <dd>Developer + Scrum lead</dd>
-            </div>
-            <div>
-              <dt>Stack</dt>
-              <dd>SvelteKit, TypeScript</dd>
-            </div>
-            <div>
-              <dt>Data</dt>
-              <dd>PostgreSQL</dd>
-            </div>
-            <div>
-              <dt>Team</dt>
-              <dd>Cal Poly capstone</dd>
-            </div>
+            <div><dt>Focus</dt><dd>Office-hours scheduling</dd></div>
+            <div><dt>Frontend</dt><dd>SvelteKit / TypeScript</dd></div>
+            <div><dt>Data</dt><dd>PostgreSQL</dd></div>
+            <div><dt>Team role</dt><dd>Developer + Scrum lead</dd></div>
           </dl>
-
-          <a class="case-next" href="../discount-deal-app/">
-            Next project <span>→</span>
-          </a>
         </aside>
-
-        <div class="case-copy">
-          <section>
-            <p class="eyebrow">01 / The problem</p>
-            <h2>Office hours are a small workflow with a big impact.</h2>
-
-            <p>
-              Students benefit from knowing when and where they can meet with a
-              professor. Faculty need a way to create and update a schedule
-              without wrestling with disconnected bits of information.
-              MustangHours brings those needs into one place: a weekly calendar
-              for publishing office hours, with schedule data organized around
-              professors and academic terms.
-            </p>
-
-            <p>
-              The team’s discovery work has highlighted the real complexity
-              behind “just show a calendar.” Schedules shift across terms,
-              availability can change, locations and virtual meeting
-              instructions matter, and students may look for support outside
-              their own class section. The product has to make updates
-              manageable for faculty and make the result understandable to
-              students.
-            </p>
-          </section>
-
-          <section>
-            <p class="eyebrow">02 / The system</p>
-            <h2>Organize the data around change.</h2>
-
-            <p>
-              I’ve designed PostgreSQL structures for professors, terms,
-              schedules, and schedule history. Keeping the academic term and
-              schedule history in the model gives us a foundation to treat a
-              schedule as something that evolves, not a permanent block of text.
-              The application also supports calendar export so users can take
-              office hours into the tools they already use.
-            </p>
-
-            <p>
-              For account access, I implemented passwordless email verification
-              with expiring codes and PostgreSQL-backed sessions. That work
-              connects the user journey to backend rules: a login needs to be
-              convenient, but the system also has to validate codes, manage
-              session state, and keep the right person in control of a
-              professor’s schedule.
-            </p>
-
-            <p>
-              The development workflow includes Docker, Git, unit testing, and
-              AWS. I also lead Scrum activities—helping break work into tasks,
-              communicate priorities, and adjust as we learn more about what
-              the product needs.
-            </p>
-          </section>
-
-          <section>
-            <p class="eyebrow">03 / What I’m learning</p>
-            <h2>Product requirements become data decisions.</h2>
-
-            <p>
-              Schedule search, history, exports, and sign-in sound like separate
-              features, but they depend on the same foundation: the system
-              needs to represent who owns a schedule, when it applies, and how
-              a student should interpret it. Working across the stack has shown
-              me how backend choices shape the product experience long before a
-              page is rendered.
-            </p>
-
-            <p>
-              It has also taught me to treat team coordination as part of
-              engineering. A clear technical plan gives the team a shared
-              picture of the system and makes it easier to spot missing
-              questions before they turn into rework.
-            </p>
-          </section>
-
-          <div class="case-nav">
-            <a href="../findr/">← Findr</a>
-            <a href="../discount-deal-app/">
-              Discount Deal App case study →
-            </a>
-          </div>
-        </div>
       </section>
 
-      <section class="contact-section">
-        <div class="shell contact-inner">
+      <nav class="contents" aria-label="Page contents">
+        <a href="#description">Overview</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#results">Project visual</a>
+        <a href="#process">Implementation</a>
+        <a href="#references">References</a>
+      </nav>
+
+      <section class="section" id="description">
+        <div class="section-head">
+          <span class="section-num">01</span>
           <div>
-            <p class="eyebrow">More from my work</p>
-            <h2>
-              Explore another<br>
-              <span class="gradient-text">project story.</span>
-            </h2>
+            <p class="eyebrow">Project description</p>
+            <h2>Office hours are a small workflow with a big impact.</h2>
           </div>
-
-          <a class="button button-primary" href="../">
-            All projects <span aria-hidden="true">↗</span>
-          </a>
+        </div>
+        <div class="overview-grid">
+          <div class="overview-copy">
+            <p>Students benefit from knowing when and where they can meet with a professor. Faculty need a way to create and update a schedule without wrestling with disconnected bits of information. MustangHours brings those needs into one place: a weekly calendar for publishing office hours, with schedule data organized around professors and academic terms.</p>
+            <p>Schedules shift across terms, availability can change, locations and virtual meeting instructions matter, and students may look for support outside their own class section. The product has to make updates manageable for faculty and make the result understandable to students.</p>
+          </div>
+          <aside class="focus-card">
+            <h3>Project goal</h3>
+            <p>Give faculty a manageable way to publish schedules and help students find relevant office hours.</p>
+          </aside>
         </div>
       </section>
+
+      <section class="section" id="technologies">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <div>
+            <p class="eyebrow">Key technologies</p>
+            <h2>Tools and techniques.</h2>
+          </div>
+        </div>
+        <div class="tech-grid">
+          <article class="tech-item"><span class="tech-index">01</span><div><h3>SvelteKit + TypeScript</h3><p>Build the application with a typed web stack.</p></div></article>
+          <article class="tech-item"><span class="tech-index">02</span><div><h3>PostgreSQL</h3><p>Stores professor, term, schedule, and history data.</p></div></article>
+          <article class="tech-item"><span class="tech-index">03</span><div><h3>Passwordless sign-in</h3><p>Uses expiring email verification codes and stored sessions.</p></div></article>
+          <article class="tech-item"><span class="tech-index">04</span><div><h3>Calendar export</h3><p>Lets users bring office hours into their existing calendar tools.</p></div></article>
+          <article class="tech-item"><span class="tech-index">05</span><div><h3>Docker + AWS</h3><p>Support the development and deployment workflow.</p></div></article>
+          <article class="tech-item"><span class="tech-index">06</span><div><h3>Scrum</h3><p>Coordinates team tasks, priorities, and iteration.</p></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="results">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <div>
+            <p class="eyebrow">Project visual</p>
+            <h2>Illustrating the experience.</h2>
+          </div>
+        </div>
+        <div class="image-notice">
+          <strong>Image note:</strong>
+          <span>Calendar interface illustration for the scheduling workflow; shown as a concept visual, not a screenshot of the running app.</span>
+        </div>
+        <div class="gallery single-preview">
+          <figure class="project-preview-art">
+            <div class="case-art case-art-calendar" role="img" aria-label="Illustrated weekly calendar showing office-hour sessions">
+              <div class="schedule-window"><div class="schedule-header"><b>Office Hours</b><span>‹ &nbsp; Week of Nov 16 &nbsp; ›</span><span class="schedule-avatar">AL</span></div><div class="schedule-columns"><div class="schedule-day"><small>MON</small><b>16</b><i></i><i></i><i></i></div><div class="schedule-day active"><small>TUE</small><b>17</b><i></i><i class="session"></i><i></i></div><div class="schedule-day"><small>WED</small><b>18</b><i></i><i></i><i class="session"></i></div><div class="schedule-day"><small>THU</small><b>19</b><i></i><i></i><i></i></div><div class="schedule-day"><small>FRI</small><b>20</b><i></i><i class="session"></i><i></i></div></div><div class="schedule-note">2:00 PM &nbsp; Drop in · Building 14, Room 202</div></div><div class="case-art-caption">MUSTANGHOURS · CALENDAR CONCEPT</div>
+            </div>
+            <figcaption>Calendar interface illustration for the scheduling workflow; shown as a concept visual, not a screenshot of the running app.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <div>
+            <p class="eyebrow">Implementation</p>
+            <h2>Organize the data around change.</h2>
+          </div>
+        </div>
+        <div class="overview-copy">
+          <p>I’ve designed PostgreSQL structures for professors, terms, schedules, and schedule history. Keeping the academic term and schedule history in the model gives us a foundation to treat a schedule as something that evolves, not a permanent block of text. The application also supports calendar export so users can take office hours into the tools they already use.</p>
+          <p>For account access, I implemented passwordless email verification with expiring codes and PostgreSQL-backed sessions. That work connects the user journey to backend rules: a login needs to be convenient, but the system also has to validate codes, manage session state, and keep the right person in control of a professor’s schedule.</p>
+          <p>The development workflow includes Docker, Git, unit testing, and AWS. I also lead Scrum activities—helping break work into tasks, communicate priorities, and adjust as we learn more about what the product needs.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card"><h3>Schedule history</h3><p>Models schedules as records that change across academic terms.</p></article>
+          <article class="process-card"><h3>Account access</h3><p>Expiring verification codes and sessions support passwordless sign-in.</p></article>
+          <article class="process-card"><h3>Team workflow</h3><p>Docker, Git, testing, AWS, and Scrum support development and delivery.</p></article>
+        </div>
+        <div class="focus-card learning-card">
+          <h3>What I’m learning</h3>
+          <p><strong>Product requirements become data decisions.</strong> Schedule search, history, exports, and sign-in sound like separate features, but they depend on the same foundation: the system needs to represent who owns a schedule, when it applies, and how a student should interpret it. Working across the stack has shown me how backend choices shape the product experience long before a page is rendered. It has also taught me to treat team coordination as part of engineering. A clear technical plan gives the team a shared picture of the system and makes it easier to spot missing questions before they turn into rework.</p>
+        </div>
+      </section>
+
+      <section class="section" id="references">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <div>
+            <p class="eyebrow">References and resources</p>
+            <h2>Documentation and further reading.</h2>
+          </div>
+        </div>
+        <ul class="references">
+          <li><a href="https://svelte.dev/docs/kit" target="_blank" rel="noreferrer">SvelteKit documentation</a><br>Framework reference for building the application.</li>
+          <li><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noreferrer">TypeScript handbook</a><br>Reference for the project’s typed JavaScript.</li>
+          <li><a href="https://www.postgresql.org/docs/" target="_blank" rel="noreferrer">PostgreSQL documentation</a><br>Database reference for schemas, constraints, and queries.</li>
+          <li><a href="https://docs.docker.com/" target="_blank" rel="noreferrer">Docker documentation</a><br>Container workflow reference.</li>
+          <li><a href="https://resend.com/docs" target="_blank" rel="noreferrer">Resend documentation</a><br>Email service reference.</li>
+        </ul>
+        <p class="credits-note">Links are provided as learning references for the technologies and practices described in this case study.</p>
+      </section>
+
+      <nav class="contents project-nav" aria-label="Other project pages">
+        <a href="../findr/">← Findr</a>
+        <a href="../discount-deal-app/">Discount Deal App case study →</a>
+        <a href="../">All projects</a>
+      </nav>
     </main>
 
-    <footer class="site-footer shell">
-      <a class="wordmark footer-mark" href="../../">
-        <span class="wordmark-mark">a<span>.</span></span>
-        <span>Aaron Lee</span>
-      </a>
-
-      <p>Built with curiosity, coffee, and a sunset palette.</p>
-
-      <div class="footer-links">
-        <a href="https://github.com/aleecodi" target="_blank" rel="noreferrer">
-          GitHub ↗
-        </a>
-        <a
-          href="https://www.linkedin.com/in/aaron-lee-b5a855252"
-          target="_blank"
-          rel="noreferrer"
-        >
-          LinkedIn ↗
-        </a>
-        <a href="mailto:alee670@calpoly.edu">Email ↗</a>
-      </div>
-
-      <span class="copyright">
-        © <span data-year>2026</span> Aaron Lee
-      </span>
+    <footer class="footer">
+      <span>Project Case Study · Aaron Lee</span>
+      <a href="#title">Back to top ↑</a>
     </footer>
-  </body>
+  </div>
+</body>
 </html>

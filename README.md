@@ -5,7 +5,7 @@ A static, multi-page personal portfolio with a sunset coding theme. It uses plai
 ## Pages and routes
 
 - `index.html` — home, selected projects, approach, research/work snapshots, contact
-- `projects/` — detailed project stories
+- `projects/` — project index linking to five detailed stories: `projects/graphics/`, `projects/findr/`, `projects/mustanghours/`, `projects/discount-deal-app/`, and `projects/thelastslice/`
 - `experience/` — research and work experience
 - `about/` — profile, skills, and education
 

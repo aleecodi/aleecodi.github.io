@@ -5,94 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171421">
   <meta name="description" content="A C++ and OpenGL mountain scene exploring transformations, camera views, shaders, textures, and particle rendering.">
-  <meta property="og:title" content="Mountain Scene — Computer Graphics Project">
+  <meta property="og:title" content="Fuji Scene — Computer Graphics Project">
   <meta property="og:description" content="An interactive C++ and OpenGL mountain scene by Aaron Lee.">
   <meta property="og:image" content="thumb.jpg">
   <title>Mountain Scene | Computer Graphics Project</title>
-  <style>
-    :root{
-      color-scheme:dark;
-      --bg:#171421;--panel:#211d2b;--panel-soft:#24202e;--ink:#f6f0ee;
-      --muted:#c1b7c4;--dim:#928798;--line:rgba(255,255,255,.11);
-      --peach:#ff9b79;--gold:#ffc879;--coral:#f07878;--lav:#c6a7fb;
-      --mono:ui-monospace,SFMono-Regular,Consolas,monospace;
-      --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      --display:ui-rounded,"Trebuchet MS",var(--sans);
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:24px}
-    body{margin:0;background:radial-gradient(ellipse at 84% 0,rgba(240,120,120,.08),transparent 33%),var(--bg);color:var(--ink);font:15px/1.65 var(--sans)}
-    a{color:var(--peach)}a:hover{color:var(--gold)}
-    .wrap{width:min(1000px,calc(100% - 40px));margin:0 auto}
-    .topline{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);color:var(--dim);font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-    .topline strong{color:var(--peach);font-weight:500}
-    .hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.7fr);gap:40px;align-items:center;padding:47px 0 34px;border-bottom:1px solid var(--line)}
-    .eyebrow{margin:0 0 10px;color:var(--peach);font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
-    h1{margin:0;font:750 clamp(42px,6vw,66px)/1.04 var(--display);letter-spacing:-.06em}
-    .gradient{background:linear-gradient(100deg,var(--gold),var(--peach) 55%,var(--coral));background-clip:text;color:transparent;-webkit-background-clip:text}
-    .dek{max-width:620px;margin:17px 0 0;color:var(--muted);font-size:14px;line-height:1.8}
-    .pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
-    .pill{padding:5px 9px;border:1px solid var(--line);border-radius:5px;background:rgba(255,255,255,.025);color:#ded4df;font:8px var(--mono)}
-    .snapshot{padding:17px 18px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,rgba(255,155,121,.06),rgba(198,167,251,.035))}
-    .snapshot h2{margin:0 0 12px;font:600 12px var(--display)}
-    .snapshot dl{display:grid;grid-template-columns:1fr;gap:0;margin:0}
-    .snapshot dl div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.07)}
-    .snapshot dt{color:var(--dim);font:8px var(--mono);text-transform:uppercase;letter-spacing:.08em}
-    .snapshot dd{margin:0;color:var(--muted);font-size:10px;text-align:right}
-    .contents{display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 0;border-bottom:1px solid var(--line);font-size:10px}
-    .contents a{text-decoration:none;color:var(--muted)}.contents a:hover{color:var(--peach)}
-    .section{padding:37px 0;border-bottom:1px solid var(--line)}
-    .section-head{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start;margin-bottom:18px}
-    .section-num{padding-top:5px;color:var(--peach);font:9px var(--mono)}
-    .section h2{margin:0;font:650 clamp(24px,3.3vw,33px)/1.18 var(--display);letter-spacing:-.045em}
-    .section-intro{max-width:720px;margin:8px 0 0;color:var(--muted);font-size:12px;line-height:1.75}
-    .overview-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:start}
-    .overview-copy p{margin:0 0 12px;color:var(--muted);font-size:12px;line-height:1.85}
-    .focus-card{padding:16px;border-left:2px solid var(--peach);border-radius:0 8px 8px 0;background:rgba(255,255,255,.035)}
-    .focus-card h3{margin:0 0 6px;color:var(--gold);font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}
-    .focus-card p{margin:0;color:var(--muted);font-size:11px;line-height:1.7}
-    .tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-    .tech-item{display:grid;grid-template-columns:25px 1fr;gap:10px;padding:12px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.025)}
-    .tech-index{color:var(--peach);font:8px var(--mono)}
-    .tech-item h3{margin:0 0 3px;font:600 11px var(--display)}
-    .tech-item p{margin:0;color:var(--muted);font-size:10px;line-height:1.6}
-    .image-notice{display:flex;gap:10px;align-items:flex-start;margin:0 0 15px;padding:11px 13px;border:1px solid rgba(255,200,121,.25);border-radius:7px;background:rgba(255,200,121,.055);color:#e9d7c4;font-size:10px;line-height:1.65}
-    .image-notice strong{flex:0 0 auto;color:var(--gold);font-weight:600}
-    .gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
-    figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:9px;background:var(--panel)}
-    .gallery img{display:block;width:100%;height:235px;object-fit:cover}
-    .gallery figure:nth-child(2) img{height:235px;object-fit:cover}
-    figcaption{padding:9px 11px;color:var(--dim);font-size:9px;line-height:1.55}
-    .image-howto{margin:11px 0 0;color:var(--dim);font-size:9px;line-height:1.65}
-    .process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-    .process-card{padding:14px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.025)}
-    .process-card h3{margin:0 0 6px;color:var(--gold);font:600 11px var(--display)}
-    .process-card p{margin:0;color:var(--muted);font-size:10px;line-height:1.7}
-    .references{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:0;padding:0;list-style:none}
-    .references li{padding:9px 0;border-top:1px solid rgba(255,255,255,.075);color:var(--muted);font-size:10px;line-height:1.6}
-    .references a{overflow-wrap:anywhere}
-    .references code{color:#eadde9}
-    .credits-note{margin:13px 0 0;color:var(--dim);font-size:9px;line-height:1.6}
-    .footer{display:flex;justify-content:space-between;gap:15px;padding:19px 0 26px;color:var(--dim);font:8px var(--mono)}
-    .footer a{text-decoration:none}
-    @media(max-width:700px){
-      .wrap{width:calc(100% - 30px)}.topline{font-size:8px}
-      .hero{grid-template-columns:1fr;gap:19px;padding:35px 0 25px}
-      h1{font-size:clamp(42px,12vw,58px)}.dek{font-size:13px}
-      .snapshot{max-width:none}.snapshot dl{grid-template-columns:1fr 1fr;column-gap:14px}
-      .snapshot dl div{display:block}.snapshot dd{text-align:left;margin-top:3px}
-      .section{padding:28px 0}.section-head{grid-template-columns:32px 1fr;gap:8px}
-      .overview-grid,.tech-grid,.gallery,.process-grid,.references{grid-template-columns:1fr}
-      .gallery img,.gallery figure:nth-child(2) img{height:auto;max-height:320px}
-      .image-notice{display:block}.image-notice strong{display:block;margin-bottom:3px}
-      .footer{flex-direction:column;gap:6px}
-    }
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  </style>
+  <link rel="stylesheet" href="../../styles.css">
 </head>
-<body>
+<body class="project-report">
   <div class="wrap">
-    <header class="topline"><strong>Computer Graphics · Final Project</strong><span>Aaron Lee</span></header>
+    <header class="topline"><strong>Computer Graphics · Final Project</strong><a href="../../">Aaron Lee</a></header>
     <main>
       <section class="hero" aria-labelledby="title">
         <div>
@@ -139,12 +60,12 @@
 
       <section class="section" id="results">
         <div class="section-head"><span class="section-num">03</span><div><p class="eyebrow">Results images</p><h2>Scene and source imagery.</h2></div></div>
-        <div class="image-notice"><strong>Image note:</strong><span>The scene concept image is an illustration of the project, not a screenshot of the running application. The included sky texture is also shown as a project asset.</span></div>
+        <div class="image-notice"><strong>Before submitting:</strong><span>The scene image below is an illustration, not a capture from the running project. Replace it or add screenshots of the actual output: a full scene view, an alternate camera angle, and a shader or particle effect.</span></div>
         <div class="gallery">
-          <figure><img src="images/scene-concept.jpg" alt="Illustration of the mountain scene with a hiker and snowman at the summit"><figcaption>Scene concept illustration · a visual overview of the mountain environment.</figcaption></figure>
+          <figure><img src="images/scene-concept.jpg" alt="Illustration of the mountain scene with a hiker and snowman at the summit"><figcaption>Illustrative scene concept · use an application screenshot here for final results.</figcaption></figure>
           <figure><img src="images/fuji-morning-sky.png" alt="Blue sky texture with soft clouds and a warm horizon"><figcaption>Sky texture asset included in this folder.</figcaption></figure>
         </div>
-        
+        <p class="image-howto">To add a screenshot, place it in <code>images/</code> and add a figure using a relative path such as <code>images/final-scene.png</code>.</p>
       </section>
 
       <section class="section" id="process">

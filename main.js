@@ -17,10 +17,16 @@ if (menuButton && nav) {
   });
 }
 
-const path = window.location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
-document.querySelectorAll('.site-nav a').forEach((link) => {
-  const target = new URL(link.href, window.location.href).pathname.replace(/index\.html$/, '').replace(/\/$/, '');
-  if (target === path) link.setAttribute('aria-current', 'page');
+const cleanPath = (value) => value.replace(/index\.html$/, '').replace(/\/$/, '');
+const path = cleanPath(window.location.pathname);
+const navLinks = [...document.querySelectorAll('.site-nav a')];
+const homeLink = navLinks.find((link) => link.textContent.trim().startsWith('Home'));
+const homePath = homeLink ? cleanPath(new URL(homeLink.href, window.location.href).pathname) : '';
+navLinks.forEach((link) => {
+  const target = cleanPath(new URL(link.href, window.location.href).pathname);
+  if (target === path || (target !== homePath && path.startsWith(`${target}/`))) {
+    link.setAttribute('aria-current', 'page');
+  }
 });
 
 document.querySelectorAll('[data-year]').forEach((element) => {
