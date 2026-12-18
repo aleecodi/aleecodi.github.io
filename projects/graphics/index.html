@@ -4,22 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171421">
-  <meta name="description" content="A C++ and OpenGL mountain scene exploring transformations, camera views, shaders, textures, and particle rendering.">
-  <meta property="og:title" content="Fuji Scene — Computer Graphics Project">
-  <meta property="og:description" content="An interactive C++ and OpenGL mountain scene by Aaron Lee.">
+  <meta name="description" content="A C++ and OpenGL Mt Fuji scene exploring transformations, camera views, shaders, textures, and particle rendering.">
+  <meta property="og:title" content="Mt Fuji Scene — Computer Graphics Project">
+  <meta property="og:description" content="An interactive C++ and OpenGL Mt Fuji scene by Aaron Lee.">
   <meta property="og:image" content="thumb.jpg">
-  <title>Mountain Scene | Computer Graphics Project</title>
+  <title>Mt Fuji Scene | Computer Graphics Project</title>
   <link rel="stylesheet" href="../../styles.css">
 </head>
 <body class="project-report">
   <div class="wrap">
-    <header class="topline"><strong>Computer Graphics · Final Project</strong><a href="../../">Aaron Lee</a></header>
+    <header class="topline"><strong>Computer Graphics · Final Project</strong><span>Aaron Lee</span></header>
     <main>
       <section class="hero" aria-labelledby="title">
         <div>
           <p class="eyebrow">Interactive 3D scene</p>
-          <h1 id="title">Mountain<br><span class="gradient">Scene</span></h1>
-          <p class="dek">A C++ and OpenGL project exploring how geometry, transforms, cameras, lighting, textures, and shaders can create an interactive mountain environment. A hiker and snowman share the summit.</p>
+          <h1 id="title">Mt Fuji<br><span class="gradient">Scene</span></h1>
+          <p class="dek">A C++ and OpenGL project exploring how geometry, transforms, cameras, lighting, textures, and shaders can create an interactive Mt Fuji environment. A hiker and snowman share the summit.</p>
           <div class="pills"><span class="pill">C++</span><span class="pill">OpenGL</span><span class="pill">GLSL</span><span class="pill">GLM</span><span class="pill">Real-time rendering</span></div>
         </div>
         <aside class="snapshot" aria-label="Project summary">
@@ -39,10 +39,10 @@
         <div class="section-head"><span class="section-num">01</span><div><p class="eyebrow">Project description</p><h2>Turning separate objects into one scene.</h2></div></div>
         <div class="overview-grid">
           <div class="overview-copy">
-            <p>The project builds a small real-time 3D world around a mountain summit. It brings together terrain, a hiker, a snowman, trees, sky, and atmospheric details. The main graphics challenge is making those pieces feel connected: objects need to share a coherent space, and the camera needs to make their positions clear.</p>
+            <p>The project builds a small real-time 3D world around Mt Fuji's summit. It brings together terrain, a hiker, a snowman, trees, sky, and atmospheric details. The main graphics challenge is making those pieces feel connected: objects need to share a coherent space, and the camera needs to make their positions clear.</p>
             <p>I worked with model transforms to position and articulate objects, shader and texture work to shape the scene’s appearance, and camera controls to explore the environment from different points of view.</p>
           </div>
-          <aside class="focus-card"><h3>Project goal</h3><p>Create an interactive mountain scene that demonstrates how 3D objects, lighting, textures, and camera movement combine into a readable composition.</p></aside>
+          <aside class="focus-card"><h3>Project goal</h3><p>Create an interactive Mt Fuji scene that demonstrates how 3D objects, lighting, textures, and camera movement combine into a readable composition.</p></aside>
         </div>
       </section>
 
@@ -59,13 +59,32 @@
       </section>
 
       <section class="section" id="results">
-        <div class="section-head"><span class="section-num">03</span><div><p class="eyebrow">Results images</p><h2>Scene and source imagery.</h2></div></div>
-        <div class="image-notice"><strong>Before submitting:</strong><span>The scene image below is an illustration, not a capture from the running project. Replace it or add screenshots of the actual output: a full scene view, an alternate camera angle, and a shader or particle effect.</span></div>
+        <div class="section-head"><span class="section-num">03</span><div><p class="eyebrow">Results images</p><h2>Project screenshots and source imagery.</h2></div></div>
+        <div class="image-notice"><strong>Image note:</strong><span>The first four images are captures of the running graphics project from different camera views. The final image is the sky texture asset.</span></div>
+        <!-- To replace a project photo, change its file in images/ and update the src, alt text, and caption below. -->
         <div class="gallery">
-          <figure><img src="images/scene-concept.jpg" alt="Illustration of the mountain scene with a hiker and snowman at the summit"><figcaption>Illustrative scene concept · use an application screenshot here for final results.</figcaption></figure>
-          <figure><img src="images/fuji-morning-sky.png" alt="Blue sky texture with soft clouds and a warm horizon"><figcaption>Sky texture asset included in this folder.</figcaption></figure>
+          <figure>
+            <img src="images/full-scene.webp" alt="Wide view of the low-poly Mt Fuji, trees, and flock of birds" loading="lazy">
+            <figcaption>Full scene view · Mt Fuji, trees, and flocking birds.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/angled-mt-fuji.webp" alt="Angled view looking across the dark low-poly Mt Fuji slope" loading="lazy">
+            <figcaption>Angled view · terrain geometry and tree placement.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/summit-characters.webp" alt="Close view of the Mt Fuji summit with a hiker and snowman" loading="lazy">
+            <figcaption>Summit view · hiker and snowman sharing the Mt Fuji summit.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/overhead-view.webp" alt="Overhead view of Mt Fuji, trees, and birds" loading="lazy">
+            <figcaption>Overhead view · scene composition and bird positions.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/darknight.jpg" alt="Dark Blue sky texture with starry sky" loading="lazy">
+            <figcaption>Sky texture asset used to add atmosphere to the scene.</figcaption>
+          </figure>
         </div>
-        <p class="image-howto">To add a screenshot, place it in <code>images/</code> and add a figure using a relative path such as <code>images/final-scene.png</code>.</p>
+        
       </section>
 
       <section class="section" id="process">
@@ -85,9 +104,9 @@
           <li><a href="https://github.com/g-truc/glm" target="_blank" rel="noreferrer">GLM · OpenGL Mathematics</a><br>Vector and matrix mathematics.</li>
           <li><a href="https://github.com/Dav1dde/glad" target="_blank" rel="noreferrer">GLAD</a><br>OpenGL function loader.</li>
           <li>Course starter framework<br><code>Program</code>, <code>MatrixStack</code>, <code>Shape</code>, <code>Texture</code>, <code>WindowManager</code>, and particle-system support.</li>
-          <li>Sky texture<br><code>images/fuji-morning-sky.png</code>, included with the page.</li>
+          <li>Sky texture<br><code>images/darknight.jpg</code>, included with the page.</li>
         </ul>
-        <p class="credits-note">If the final scene includes downloaded models or other third-party assets, add each original source and license here.</p>
+        <p class="credits-note">To change the gallery images, replace the files in <code>images/</code> and edit their <code>src</code>, alt text, and captions in this section. The required thumbnail is <code>thumb.jpg</code>.</p>
       </section>
     </main>
     <footer class="footer"><span>Computer Graphics Final Project · Aaron Lee</span><a href="#title">Back to top ↑</a></footer>
